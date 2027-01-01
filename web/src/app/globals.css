@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --color-wand: #f2f4f6;      /* kühle weiße Wand aus den Fotos */
+  --color-linie: #d9dee5;
+  --color-tinte: #14194a;     /* Dunkelblau des Logos */
+  --color-text: #454b68;
+  --color-kabel: #1c46c8;     /* Blau der Netzwerkkabel: nur Aktionen */
+  --color-kabel-tief: #15369e;
+  --color-hell: #19bfe3;      /* Helles Logoblau: nur Markierungen */
+  --font-sans: var(--schibsted), system-ui, sans-serif;
+  --breakpoint-xs: 26rem;
+}
+
+@layer base {
+html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
+body { background: #fff; color: var(--color-text); font-size: 1.0625rem; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+h1, h2, h3 { color: var(--color-tinte); text-wrap: balance; }
+p { text-wrap: pretty; }
+:focus-visible { outline: 3px solid var(--color-hell); outline-offset: 3px; }
+}
+
+@utility breite { width: min(100% - 2.5rem, 76rem); margin-inline: auto; }
+@utility titel { font-size: clamp(1.9rem, 1.3rem + 2.2vw, 3rem); line-height: 1.1; font-weight: 600; letter-spacing: -0.022em; }
+
+details > summary { list-style: none; }
+details > summary::-webkit-details-marker { display: none; }
+@supports (interpolate-size: allow-keywords) {
+  :root { interpolate-size: allow-keywords; }
+  details::details-content { height: 0; overflow: clip; transition: height .28s ease, content-visibility .28s allow-discrete; }
+  details[open]::details-content { height: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, ::before, ::after, ::details-content { transition-duration: .01ms !important; }
+}
