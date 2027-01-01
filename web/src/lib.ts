@@ -1,4 +1,4 @@
-// Angaben, die auf mehreren Seiten stehen. Preise stammen aus der bisherigen preise.html.
+// Angaben, die auf mehreren Seiten stehen. Stundensätze hat der Nutzer im Januar 2027 neu festgelegt, Anfahrt und Festpreise stammen aus der bisherigen preise.html.
 export const TERMIN = 'https://cal.com/etlabora-it/erstberatung';
 export const TEL = { text: '015 510 385216', href: 'tel:+4915510385216' };
 export const WHATSAPP = 'https://wa.me/4915510385216';
@@ -25,8 +25,8 @@ export const leistungen = [
 ] as const;
 
 export const preise = {
-  betrieb: [['Support per Fernwartung', '89 €', 'pro Stunde'], ['Service vor Ort', '99 €', 'pro Stunde'], ['Server, Netzwerk, Microsoft 365', '109 €', 'pro Stunde'], ['Anfahrt innerhalb Bonns', '29 €', 'pauschal'], ['Laufende Betreuung und Projekte', 'Angebot', 'passend zum Betrieb']],
-  zuhause: [['Fernwartung', '69 €', 'pro Stunde'], ['Service vor Ort', '79 €', 'pro Stunde'], ['Anfahrt innerhalb Bonns', '19 €', 'pauschal'], ['Anfahrt außerhalb Bonns', '0,50 €', 'pro Kilometer'], ['Kurzes Erstgespräch am Telefon', 'kostenlos', 'bis etwa 10 Minuten']],
+  betrieb: [['Per Fernwartung oder vor Ort', '89 €', 'pro Stunde'], ['Anfahrt innerhalb Bonns', '29 €', 'pauschal'], ['Laufende Betreuung und Projekte', 'Angebot', 'passend zum Betrieb']],
+  zuhause: [['Per Fernwartung oder vor Ort', '50 €', 'pro Stunde'], ['Anfahrt innerhalb Bonns', '19 €', 'pauschal'], ['Anfahrt außerhalb Bonns', '0,50 €', 'pro Kilometer'], ['Kurzes Erstgespräch am Telefon', 'kostenlos', 'bis etwa 10 Minuten']],
 } as const;
 
 export const festpreise = [
